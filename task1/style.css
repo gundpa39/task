@@ -1,0 +1,77 @@
+.h10 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* 🌌 INTRO - dark blue with grey combo */
+.intro-section {
+  display: flex;             
+  flex-direction: column;     
+  align-items: center;       
+  justify-content: center;    
+  height: 150px;              
+  background: linear-gradient(135deg, #0a0f4c, #3a3a3a); /* dark blue + grey */
+  color: white;
+  text-align: center;         
+}
+
+/* 💬 ABOUT - keeping same tone for now (optional to modify later) */
+.about-section {
+  display: flex;             
+  flex-direction: column;     
+  align-items: center;       
+  justify-content: center;    
+  height: 150px;              
+  background-color: rgb(30, 65, 80); 
+  color: white;
+  text-align: center; 
+}
+
+/* 📘 EDUCATION - light blue theme */
+.education-section {
+  display: flex;             
+  flex-direction: column;     
+  align-items: center;       
+  justify-content: center;    
+  height: 150px;              
+  background-color: #4aa3f0; /* light blue */
+  color: white;
+  text-align: center; 
+}
+
+/* 💡 SKILLS - yellow theme */
+.skills-section {
+  display: flex;             
+  flex-direction: column;     
+  align-items: center;       
+  justify-content: center;    
+  height: 290px;              
+  background-color: #f6c90e; /* bright yellow */
+  color: #1b1b1b;             /* dark text for contrast */
+  text-align: center; 
+}
+
+/* 🧩 PROJECTS - light purple */
+.projects-section {
+  display: flex;             
+  flex-direction: column;     
+  align-items: center;       
+  justify-content: center;    
+  height: 150px;              
+  background-color: #b68df5; /* light purple */
+  color: white;
+  text-align: center; 
+}
+
+/* 💚 CONTACT - green theme */
+.contact-section {
+  display: flex;             
+  flex-direction: column;     
+  align-items: center;       
+  justify-content: center;    
+  height: 150px;              
+  background-color: #48c774; /* soft green */
+  color: white;
+  text-align: center; 
+}
